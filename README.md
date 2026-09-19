@@ -201,6 +201,7 @@ There are many (G)LAM-related datasets on Hugging Face. The following links will
 
 ### Datasets available elsewhere
 
+- [Curatorial Pay Archive](https://curatorsearch.com/salaries) – advertised salaries from museum, gallery and curatorial job postings, recorded exactly as published (currency, range, pay period, institution, location); CC BY 4.0, [DOI 10.5281/zenodo.22544232](https://doi.org/10.5281/zenodo.22544232)
 - [Gensim datasets](https://github.com/piskvorky/gensim-data#readme) – repository of datasets for unstructured text processing
 - [HTR datasets in Zenodo](https://zenodo.org/search?q=metadata.subjects.subject%3A%22handwritten%20text%20recognition%22&l=list&p=1&s=10&sort=bestmatch) – subject search in Zenodo
 - [HTR-United](https://htr-united.github.io) – datasets for training transcription or segmentation models
