@@ -144,6 +144,7 @@ Note: datasets for training and testing are listed in a [separate section](#data
 - [HTRFLOW demo](https://huggingface.co/spaces/Riksarkivet/htr_demo) and associated [GitHub repo](https://github.com/Swedish-National-Archives-AI-lab/htrflow_app) – explore AI models for Handwritten Text Recogntion (Swedish National Archives)
 - [Label Studio](https://labelstud.io) – data labeling platform to fine-tune LLMs, prepare training data, or validate AI models
 - [OCR correction](https://bnl.public.lu/en.html) – OCR correction tools (Bibliothèque nationale, Luxembourg)
+- [ReMynd](https://remyndai.com) – macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - [Surya](https://github.com/VikParuchuri/surya#readme) – multilingual document OCR toolkit with line-level text detection
 - [Text models from the National Library of Sweden](https://huggingface.co/KBLab) – available on Hugging Face
 - [Transkribus](https://readcoop.eu/transkribus/) – transcription, recognition, & searching of historical documents
