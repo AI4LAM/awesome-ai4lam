@@ -144,6 +144,7 @@ Note: datasets for training and testing are listed in a [separate section](#data
 - [HTRFLOW demo](https://huggingface.co/spaces/Riksarkivet/htr_demo) and associated [GitHub repo](https://github.com/Swedish-National-Archives-AI-lab/htrflow_app) – explore AI models for Handwritten Text Recogntion (Swedish National Archives)
 - [Label Studio](https://labelstud.io) – data labeling platform to fine-tune LLMs, prepare training data, or validate AI models
 - [OCR correction](https://bnl.public.lu/en.html) – OCR correction tools (Bibliothèque nationale, Luxembourg)
+- [PDF Fan OCR](https://pdf.fan/ocr-pdf/) – browser-based OCR that adds a searchable text layer to small batches of printed scans for checking reference numbers against the page image.
 - [Surya](https://github.com/VikParuchuri/surya#readme) – multilingual document OCR toolkit with line-level text detection
 - [Text models from the National Library of Sweden](https://huggingface.co/KBLab) – available on Hugging Face
 - [Transkribus](https://readcoop.eu/transkribus/) – transcription, recognition, & searching of historical documents
